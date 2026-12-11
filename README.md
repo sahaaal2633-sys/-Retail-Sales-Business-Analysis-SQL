@@ -56,4 +56,6 @@ This project analyses retail sales data using MySQL to understand business perfo
 - Currency symbols in the Excel-formatted data have not been independently verified.
 
 ## Author
-Junior Data Analyst Portfolio Project
+Sahal Gafoor
+
+Aspiring Junior Data Analyst
